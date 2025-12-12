@@ -1,0 +1,109 @@
+========================
+ACADEMIC INFORMATION (STUDENT DOMAIN)
+========================
+
+The 12th standard syllabus for 2025 includes:
+- Advanced Calculus
+- Modern Physics
+- Organic Chemistry
+- Computer Science with Python
+- English Core
+- Applied Mathematics (Optional)
+
+The admission fee for 12th standard is ₹45,000 per year. 
+This fee includes:
+- Tuition fees
+- Lab access
+- Library membership
+- Annual academic resources fee
+
+The re-exam (supplementary exam) fee is ₹500 per subject.  
+Students must apply at least 7 days before the exam date.
+
+Internal assessment weightage is 20% of the final score.  
+It includes:
+- Unit tests
+- Assignments
+- Practical exams
+- Attendance contribution
+
+The school timing for the morning batch is 8:00 AM to 1:30 PM (Monday to Friday).  
+Saturday is a holiday for all academic batches.
+
+The official exam timetable is usually released in the first week of November each year.  
+Students can download the PDF timetable from the student dashboard.
+
+Results for 12th standard are published on the official portal within 45 days after the final board exam.
+
+Attendance requirement:  
+Students must maintain a minimum of 75% attendance to be eligible for final exams.
+
+Syllabus updates or revisions are published on the academic notice board and the official website.
+
+The revaluation fee is ₹300 per subject.  
+Students can apply within 5 days of receiving their marksheet.
+
+========================
+SUPPORT INFORMATION (TECHNICAL & ADMIN DOMAIN)
+========================
+
+To reset the college portal password:
+1. Visit the official student portal.
+2. Click on “Forgot Password”.
+3. Enter your registered mobile number or email ID.
+4. Enter the OTP sent to your device.
+5. Create a new password and confirm it.
+
+If the OTP is not received during password reset:
+- Check if your registered mobile number is active.
+- Ensure notifications from college are not blocked.
+- Contact IT support to update your phone number if required.
+
+Login issues commonly occur due to:
+- Incorrect username/password
+- Expired password (validity: 90 days)
+- Account lock after 5 failed attempts
+- Browser cache errors
+Clearing cookies or using incognito mode usually fixes browser-related issues.
+
+To apply for a new ID card:
+- Go to the admin office between 10 AM and 1 PM.
+- Submit a passport-size photo.
+- Pay ₹150 for reissue.
+- New ID cards are issued within 3 working days.
+
+Fee payment methods accepted:
+- UPI
+- Net Banking
+- Credit/Debit Card (Visa / Mastercard)
+- Cash payments are accepted only at the admin counter from 10 AM to 2 PM.
+
+If online fee payment fails:
+- Wait for 30 minutes and check payment status on the portal.
+- If the transaction is not reflected, contact accounts with the transaction ID.
+- Refunds (if deducted) take 5–7 business days.
+
+Portal maintenance schedule:
+- Every Sunday from 1 AM to 5 AM
+During maintenance, login and payment services may be temporarily unavailable.
+
+Library card issues:
+- Lost library cards cost ₹100 for reissue.
+- Students must report the loss immediately to block previous access.
+
+WiFi access issues:
+- Default WiFi password format: FirstName@Last4DigitsOfID
+- If password doesn’t work, visit the IT desk for reset.
+
+Certificates & Documents:
+- Bonafide certificate processing time: 2 working days.
+- Leaving certificate processing time: 7 working days.
+
+Admin Office Timings:
+- Monday to Friday: 9:30 AM to 3:00 PM
+- Saturday: 9:30 AM to 12:30 PM
+- Sunday: Closed
+
+========================
+END OF KNOWLEDGE BASE
+========================

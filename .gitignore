@@ -1,0 +1,76 @@
+# ---------------------------
+# Python Cache & Bytecode
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# ---------------------------
+# Virtual Environment
+# ---------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# ---------------------------
+# Streamlit Cache
+# ---------------------------
+.streamlit/
+**/.streamlit/
+
+# ---------------------------
+# Environment Variables
+# ---------------------------
+.env
+*.env
+.env.*
+
+# ---------------------------
+# ChromaDB Vector Store
+# ---------------------------
+chroma_db/
+chroma/
+vectorstore/
+data/chroma/
+*.sqlite3
+index/
+index_store/
+*.bin
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+*.logs
+logs/
+debug.log
+
+# ---------------------------
+# OS / Editor Files
+# ---------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ---------------------------
+# Jupyter / Notebook
+# ---------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# ---------------------------
+# Build / Dist (if you add packaging later)
+# ---------------------------
+build/
+dist/
+*.egg-info/
+
+# ---------------------------
+# VSCode Settings (optional)
+# ---------------------------
+.vscode/
+.history/
